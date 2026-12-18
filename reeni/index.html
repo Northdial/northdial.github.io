@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="fi" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reeni – harjoittelun suunnittelu ja seuranta Androidilla</title>
+  <meta name="description" content="Kirjaa harjoitukset, seuraa kehitystä ja suunnittele ohjelmia. Reeni kokoaa harjoitusaineiston tekoälyanalyysiin ja tuo valmiin ohjelman takaisin sovellukseen.">
+  <meta property="og:locale" content="fi_FI">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Reeni – harjoittelun suunnittelu ja seuranta Androidilla">
+  <meta property="og:description" content="Harjoitusohjelmat, sarjojen kirjaaminen, kehityskäyrät ja harjoittelun analysointi valitsemallasi tekoälypalvelulla.">
+  <link rel="canonical" href="https://northdial.github.io/reeni/">
+  <meta property="og:url" content="https://northdial.github.io/reeni/">
+  <meta property="og:image" content="https://northdial.github.io/reeni/kuvat/icon-512.png">
+  <meta property="og:image:alt" content="Reenin sovelluskuvake">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta name="theme-color" content="#051d15">
+  <link rel="icon" href="kuvat/icon-512.png">
+  <link rel="alternate" hreflang="en" href="en.html">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body id="alku">
+
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="sr-svg" aria-hidden="true">
+  <symbol id="ic-zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></symbol>
+  <symbol id="ic-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="ic-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M4.9 4.9l1.8 1.8m10.6 10.6 1.8 1.8M2 12h2.5M19.5 12H22M4.9 19.1l1.8-1.8m10.6-10.6 1.8-1.8"/></symbol>
+  <symbol id="ic-moon" viewBox="0 0 24 24"><path d="M20.4 14.5A8.5 8.5 0 1 1 9.5 3.6a7 7 0 0 0 10.9 10.9Z"/></symbol>
+  <symbol id="ic-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 4.6 3 8.1 7 9.5 4-1.4 7-4.9 7-9.5V6l-7-3Z"/><path d="m9.2 12.2 2 2 3.8-4.2"/></symbol>
+  <symbol id="ic-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+</svg>
+
+<a class="skip-link" href="#sisalto">Siirry pääsisältöön</a>
+
+<header class="site-header">
+  <nav class="wrap nav-bar" aria-label="Päävalikko">
+    <a class="brand" href="#alku">
+      <img src="kuvat/icon-512.png" width="40" height="40" alt="">
+      <span>Reeni</span>
+    </a>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#ominaisuudet">Ominaisuudet</a>
+      <a href="#tekoaly">Tekoälyvalmennus</a>
+      <a href="#kuvat">Kuvagalleria</a>
+      <a href="#yksityisyys">Tietosuoja</a>
+      <a href="#tuki">UKK</a>
+    </div>
+
+    <div class="nav-actions">
+      <a class="language-link" href="en.html" hreflang="en" lang="en" aria-label="English">EN</a>
+      <button type="button" class="theme-toggle" id="themeToggle" aria-pressed="false" aria-label="Vaalea teema">
+        <svg class="ic-light" aria-hidden="true"><use href="#ic-sun"/></svg>
+        <svg class="ic-dark" aria-hidden="true"><use href="#ic-moon"/></svg>
+        <span class="theme-label">Vaalea</span>
+      </button>
+      <a class="btn btn-primary btn-sm" href="#testaus">
+        Testaus
+        <svg aria-hidden="true"><use href="#ic-arrow"/></svg>
+      </a>
+      <button type="button" class="menu-button" aria-label="Valikko" aria-expanded="false" aria-controls="navLinks">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main id="sisalto">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>Harjoittelun suunnittelu ja seuranta</h1>
+        <p class="lead">Reeni on Android-sovellus, jossa voit laatia ohjelmia, kirjata salitreenejä ja muuta liikuntaa sekä seurata sarjapainoja ja kehonpainoa. Voit myös analysoida harjoittelua valitsemassasi tekoälypalvelussa ja tuoda sen laatiman ohjelman Reeniin.</p>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#ominaisuudet">
+            Ominaisuudet
+            <svg aria-hidden="true"><use href="#ic-arrow"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#tekoaly">
+            Tekoälyvalmennus
+          </a>
+        </div>
+
+      </div>
+
+      <div class="hero-stage">
+        <div class="phone-stage">
+          <button type="button" class="phone-frame" aria-haspopup="dialog">
+            <svg class="zoom" aria-hidden="true"><use href="#ic-zoom"/></svg>
+            <img id="heroPhoneImg" src="kuvat/pienet/etusivu-tumma.webp"
+                 alt="Etusivu mieshahmolla, tumma teema" width="1080" height="2400" fetchpriority="high">
+          </button>
+          <button type="button" class="phone-frame" aria-haspopup="dialog">
+            <svg class="zoom" aria-hidden="true"><use href="#ic-zoom"/></svg>
+            <img id="secondPhoneImg" src="kuvat/pienet/etusivu-nainen-tumma.webp"
+                 alt="Etusivu naishahmolla, tumma teema" width="1080" height="2400" fetchpriority="high">
+          </button>
+        </div>
+
+        <div class="stage-tabs" role="group" aria-label="Valitse sovellusnäkymä">
+          <button type="button" class="stage-tab is-active" aria-pressed="true" data-view="etusivu">Etusivu</button>
+          <button type="button" class="stage-tab" aria-pressed="false" data-view="historia">Pikahistoria</button>
+          <button type="button" class="stage-tab" aria-pressed="false" data-view="viikko">Viikko</button>
+          <button type="button" class="stage-tab" aria-pressed="false" data-view="ohje">Liikeohje</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ominaisuudet" class="section wrap">
+    <div class="section-head">
+      <h2>Harjoitusohjelmat, kirjaaminen ja kehitys</h2>
+    </div>
+    <div class="journey">
+      <article>
+        <a href="kuvat/viikko-vaalea.webp" aria-label="Suurenna viikon ohjelma"><img src="kuvat/pienet/viikko-vaalea.webp" loading="lazy" alt="Viikon ohjelma ja paikkaustreenin aloitus"></a>
+        <h3>Ohjelma ja viikkoseuranta</h3>
+        <p>Rakenna oma ohjelma ja jaa liikkeet treenipäiville. Viikkonäkymästä näet, mitä olet jo tehnyt ja mitä on vielä jäljellä.</p>
+      </article>
+      <article>
+        <a href="kuvat/historia-tumma.webp" aria-label="Suurenna pikahistoria"><img src="kuvat/pienet/historia-tumma.webp" loading="lazy" alt="Penkkipunnerruksen aiemmat sarjat ja muistiinpanot"></a>
+        <h3>Sarjojen kirjaaminen</h3>
+        <p>Kirjaa painot ja toistot ja merkitse halutessasi varastoon jääneet toistot (RIR). Liikkeen historiapainike näyttää viisi viimeisintä treenikertaa. Sarjan kuittaus käynnistää palautusajastimen.</p>
+      </article>
+      <article>
+        <a href="kuvat/kehitys.webp" aria-label="Suurenna kehityskäyrä"><img src="kuvat/pienet/kehitys.webp" loading="lazy" alt="Harjoittelun kokonaiskuorma viikoittain"></a>
+        <h3>Historia ja kehityskäyrät</h3>
+        <p>Selaa harjoituksia listana tai kuukausikalenterissa. Kehitysnäkymässä voit seurata kokonaiskuormaa sekä liikkeen parasta sarjapainoa ja arvioitua yhden toiston maksimia.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap extras" aria-labelledby="extras-title">
+    <h2 id="extras-title">Muut ominaisuudet</h2>
+    <dl>
+      <div>
+        <dt id="liikekirjasto"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Liikekirjasto</dt>
+        <dd>Kirjastossa on 165 vakioliikettä ja voit lisätä omia liikkeitä. Reenin omat kuvat näyttävät 24 liikkeen alku- ja loppuasennot. <a href="kuvat/ohje-vaalea.webp">Katso takakyykyn liikeohje</a>.</dd>
+      </div>
+      <div>
+        <dt><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m2 18 7-7 4 4 9-10m-7 0h7v7"/></svg>Sarjakohtaiset ehdotukset</dt>
+        <dd>Reeni vertaa sarjoja aiempiin suorituksiin ja ehdottaa ohjelmaliikkeelle seuraavaa painoa tai toistomäärää. Voit ottaa ehdotuksen käyttöön harjoituksessa.</dd>
+      </div>
+      <div>
+        <dt><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M7 9q5-4 10 0m-5 3 2-4"/></svg>Painonseuranta</dt>
+        <dd>Kirjaa painosi ja seuraa sen muutoksia ajan mittaan. Voit myös piilottaa koko osion.</dd>
+      </div>
+      <div>
+        <dt><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h4c4 0 6 12 10 12h4m-3-3 3 3-3 3M3 18h4l2-2m6-8 2-2h4m-3-3 3 3-3 3"/></svg>Vaihtoehtoliikkeet ja paikkaustreeni</dt>
+        <dd>Voit määrittää pääliikkeelle enintään kaksi vaihtoehtoa. Kokoa viikon väliin jääneet liikkeet tai sarjat paikkaustreeniksi.</dd>
+      </div>
+      <div>
+        <dt><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Historia mukaan Hevystä</dt>
+        <dd>Tuo aiemmat treenisi Hevy-yhteensopivasta CSV-tiedostosta ja tarkista tiedot ennen tallennusta.</dd>
+      </div>
+    </dl>
+  </section>
+
+  <!-- AI COACHING — BLUE-SILVER AURORA SECTION -->
+  <section id="tekoaly" class="section wrap">
+    <div class="ai-showcase">
+      <svg class="ai-waves" viewBox="0 0 1200 720" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="auroraBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0"/>
+            <stop offset="38%" stop-color="#3b82f6" stop-opacity="0.72"/>
+            <stop offset="70%" stop-color="#7dd3fc" stop-opacity="0.85"/>
+            <stop offset="100%" stop-color="#e2ecff" stop-opacity="0.35"/>
+          </linearGradient>
+          <linearGradient id="auroraSilver" x1="0%" y1="100%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#60a5fa" stop-opacity="0"/>
+            <stop offset="50%" stop-color="#e2e8f0" stop-opacity="0.75"/>
+            <stop offset="100%" stop-color="#93c5fd" stop-opacity="0"/>
+          </linearGradient>
+          <filter id="aiBlur" x="-30%" y="-30%" width="160%" height="160%">
+            <feGaussianBlur stdDeviation="28"/>
+          </filter>
+        </defs>
+        <path d="M-80 620 C 260 540, 480 280, 1280 80" fill="none" stroke="url(#auroraBlue)" stroke-width="92" filter="url(#aiBlur)" opacity="0.65"/>
+        <path d="M-40 660 C 340 590, 620 340, 1260 150" fill="none" stroke="url(#auroraSilver)" stroke-width="46" filter="url(#aiBlur)" opacity="0.5"/>
+        <path class="wave-ribbon" d="M-40 600 C 310 520, 560 280, 1260 95" fill="none" stroke="url(#auroraSilver)" stroke-width="2" opacity="0.75"/>
+        <path class="wave-ribbon" d="M-20 632 C 350 560, 630 330, 1270 155" fill="none" stroke="url(#auroraBlue)" stroke-width="1.6" opacity="0.6"/>
+        <path class="wave-ribbon" d="M20 670 C 420 600, 710 390, 1290 230" fill="none" stroke="url(#auroraSilver)" stroke-width="1.2" opacity="0.45"/>
+      </svg>
+
+      <div class="ai-grid">
+        <div class="ai-copy">
+          <h2>Tekoälyavusteinen harjoittelun analysointi ja suunnittelu</h2>
+          <p class="ai-lead">Reeni kokoaa valitun jakson harjoitukset jäsennellyksi JSON-aineistoksi ja lisää mukaan analyysiohjeet. Aineisto sisältää esimerkiksi viikoittaiset sarjamäärät, liikkeiden tunnisteet, lihasryhmä- ja välinetiedot sekä kirjatut toistot, painot ja rasitusarviot (RIR tai RPE). Nykyinen ohjelma tavoitteineen ja valmennusmuistioineen on oletuksena mukana.</p>
+          <p class="ai-lead">Ohjelmapyyntö sisältää tutkimustietoon perustuvia periaatteita, kuten kuormituksen asteittaisen lisäämisen ja sarjamäärän sovittamisen palautumiseen. Tavoitteena on auttaa tekoälyä tulkitsemaan kehitystä ja laatimaan käyttökelpoinen ohjelma pelkkää harjoitushistoriaa kattavamman aineiston avulla.</p>
+          <p class="ai-lead">Reeni valmistelee aineiston puhelimellasi. Sinä jaat sen valitsemaasi tekoälypalveluun, jossa analyysi tai ohjelma laaditaan. Reeni tarkistaa takaisin tuodun ohjelman rakenteen ja liikkeet. Sinä arvioit ohjelman sopivuuden ja hyväksyt tallennuksen.</p>
+          <div class="ai-mode-switch" role="group" aria-label="Tekoälyvalmennuksen välilehti">
+            <button type="button" class="ai-pill" data-ai-view="tekoaly" aria-controls="analysisSteps aiPhoneImg">Analysoi</button>
+            <button type="button" class="ai-pill is-active" data-ai-view="tekoaly-ohjelma" aria-controls="programSteps aiPhoneImg">Uusi ohjelma</button>
+          </div>
+          <div id="analysisSteps" hidden>
+            <ol class="ai-steps">
+              <li><span class="step-num">1</span>
+                <div><strong>Valitse ajanjakso</strong><p>Avaa Treeni → Tekoälyvalmennus → Analysoi. Valitse esimerkiksi 30 päivää ja tarkista mukaan otettavat tiedot Lisäasetuksista.</p></div>
+              </li>
+              <li><span class="step-num">2</span>
+                <div><strong>Jaa yhteenveto ja kysy</strong><p>Jaa tiedosto tai teksti valitsemallesi tekoälylle. Kysy esimerkiksi ”Miten kuormitus jakautuu lihasryhmien kesken?”</p></div>
+              </li>
+              <li><span class="step-num">3</span>
+                <div><strong>Arvioi vastaus</strong><p>Vertaa havaintoja harjoituksiisi. JSON-jaon jälkeen voit pyytää uutta ohjelmaa samassa keskustelussa toiminnolla Tee tämän analyysin pohjalta uusi ohjelma.</p></div>
+              </li>
+            </ol>
+          </div>
+          <div id="programSteps">
+            <ol class="ai-steps">
+              <li><span class="step-num">1</span>
+                <div><strong>Kuvaa lähtötilanteesi</strong><p>Kirjoita Uusi ohjelma -välilehdellä tavoitteesi, käytettävissä oleva aika, välineet ja mahdolliset rajoitteet. Oletusjakso on 60 päivää. Valitse <strong>Ilman historiaa</strong>, kun haluat koota pyynnön omista toiveistasi ja aktiivisesta liikekirjastostasi, myös omista liikkeistäsi.</p></div>
+              </li>
+              <li><span class="step-num">2</span>
+                <div><strong>Jaa ohjelmapyyntö</strong><p>Reeni liittää mukaan aktiivisen liikekirjastosi ja pyytää vastauksen sovelluksen tukemassa JSON-muodossa.</p></div>
+              </li>
+              <li><span class="step-num">3</span>
+                <div><strong>Tuo ohjelma Reeniin</strong><p>Liitä vastaus leikepöydältä tai tuo JSON-tiedosto. Tarkista liikkeet, sarjat ja toistoalueet esikatselussa. Tallennettu ohjelma näkyy Harjoitusohjelmissa.</p></div>
+              </li>
+            </ol>
+            <a class="ai-example" href="#ensimmainen-ohjelma">Ohjelmapyynnön esimerkki</a>
+          </div>
+        </div>
+
+        <div class="ai-visual">
+          <button type="button" class="ai-phone-wrap" aria-haspopup="dialog">
+            <svg class="zoom" aria-hidden="true"><use href="#ic-zoom"/></svg>
+            <img id="aiPhoneImg"
+                 src="kuvat/pienet/tekoaly-ohjelma-tumma.webp"
+                 alt="Uusi ohjelma, tumma teema"
+                 width="1080" height="2400" loading="lazy">
+          </button>
+          <div class="ai-mode-switch" role="group" aria-label="Tekoälyvalmennuksen esikatseluteema">
+            <button type="button" class="ai-pill is-active" data-ai-theme="dark">Tumma</button>
+            <button type="button" class="ai-pill" data-ai-theme="light">Vaalea</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="kuvat" class="section wrap">
+    <div class="gallery-head">
+      <div>
+        <h2>Kuvakaappaukset</h2>
+      </div>
+      <div class="filter-bar" role="group" aria-label="Suodata kuvakaappauksia">
+        <button type="button" class="filter-btn is-active" data-filter="all">Kaikki</button>
+        <button type="button" class="filter-btn" data-filter="dark">Tumma</button>
+        <button type="button" class="filter-btn" data-filter="light">Vaalea</button>
+        <button type="button" class="filter-btn" data-filter="ai">Tekoäly</button>
+      </div>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid"></div>
+    <button class="btn btn-ghost more" type="button" aria-controls="galleryGrid" aria-expanded="false">Näytä kaikki kuvat</button>
+  </section>
+
+  <!-- PRIVACY -->
+  <section id="yksityisyys" class="section wrap">
+    <div class="privacy-panel">
+      <div class="privacy-main">
+        <h2>Tietosuoja</h2>
+        <p>
+          Harjoitusten kirjaaminen ja kehityksen seuranta toimivat paikallisesti omalla laitteellasi ilman Reeni-tiliä, mainoksia, analytiikkaa tai verkkoyhteyslupaa.
+        </p>
+        <a class="text-link" href="privacy-policy.html">
+          Lue tietosuojaseloste
+          <svg aria-hidden="true"><use href="#ic-arrow"/></svg>
+        </a>
+      </div>
+
+      <ul class="privacy-list">
+        <li>
+          <svg aria-hidden="true"><use href="#ic-shield"/></svg>
+          <div>
+            <strong>Omat tiedot</strong>
+            <span>Voit viedä harjoitushistoriasi CSV-tiedostona taulukkolaskentaan.</span>
+          </div>
+        </li>
+        <li>
+          <svg aria-hidden="true"><use href="#ic-shield"/></svg>
+          <div>
+            <strong>Varmuuskopiot</strong>
+            <span>Tallenna varmuuskopio puhelimeen tai esimerkiksi Google Driveen. Säilytä tiedosto paikassa, johon vain sinulla on pääsy.</span>
+          </div>
+        </li>
+        <li>
+          <svg aria-hidden="true"><use href="#ic-shield"/></svg>
+          <div>
+            <strong>Jakaminen tekoälylle</strong>
+            <span>Tarkista mukaan valitut tiedot ennen jakamista. Tekoälypalvelu käsittelee jakamasi tiedot omien ehtojensa mukaan.</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="tuki" class="section wrap faq-grid">
+    <div class="faq-intro">
+      <h2>Käyttöohjeet ja usein kysytyt kysymykset</h2>
+      <p>Sovelluksen käyttöohje löytyy Asetuksista. Analyysin ja ohjelmatuonnin vaiheet ovat <a class="text-link" href="#tekoaly">Tekoälyvalmennus-osiossa</a>.</p>
+      <a class="text-link" href="mailto:Northdial.support@gmail.com?subject=Reeni%20%E2%80%93%20palaute">
+        Lähetä sähköpostia
+        <svg aria-hidden="true"><use href="#ic-arrow"/></svg>
+      </a>
+    </div>
+
+    <div class="faq-list">
+      <details>
+        <summary>Millä puhelimella voin testata Reeniä?</summary>
+        <p>Tarvitset Android 8.0:n tai uudemman sekä Google Play -tilin. Suljettu testaus on maksuton. <a href="#testaus">Näin pyydät kutsun</a>.</p>
+      </details>
+      <details>
+        <summary>Miten lopetan testauksen?</summary>
+        <p>Voit lopettaa milloin tahansa. Ilmoita siitä <a href="mailto:Northdial.support@gmail.com?subject=Reeni%20%E2%80%93%20testauksesta%20poistuminen">sähköpostitse</a> samasta osoitteesta, jolla liityit. Poistamme osoitteesi testiryhmästä. Jos poistat sovelluksen, ota ensin varmuuskopio treeneistäsi.</p>
+      </details>
+      <details>
+        <summary>Miten aloitan ensimmäisen treenin?</summary>
+        <p>Valitse <strong>Treeni → Luo harjoitus</strong> ja poimi liikkeet 165 liikkeen kirjastosta. Paina <strong>Aloita</strong>, kirjaa paino ja toistot ja kuittaa sarja. Päätä harjoitus yläpalkin <strong>Lopeta</strong>-painikkeesta.</p>
+      </details>
+      <details>
+        <summary>Tarvitsenko nettiä salilla?</summary>
+        <p>Harjoitusten kirjaaminen, kehityskäyrät ja <a href="#liikekirjasto">liikekirjasto</a> toimivat ilman verkkoyhteyttä. Google Playsta lataaminen ja ulkoisen verkkopohjaisen tekoälypalvelun käyttö vaativat yhteyden.</p>
+      </details>
+      <details>
+        <summary>Miten näen edelliset sarjat kesken treenin?</summary>
+        <p>Avaa liike ja napauta historiapainiketta. Näet viisi viimeisintä treenikertaa sekä muistiinpanot ja RIR- ja RPE-arvot. Voit piilottaa lämmittelyt. Palaa kirjaamaan sarja sulkemalla historia.</p>
+      </details>
+      <details>
+        <summary>Mitä sarjan merkinnät tarkoittavat?</summary>
+        <p>L1 ja L2 ovat lämmittelysarjoja. Työsarjat alkavat numerosta 1. D merkitsee pudotussarjaa ja F sarjaa, jonka teit uupumukseen asti.</p>
+      </details>
+      <details>
+        <summary>Voinko tuoda treenini Hevystä?</summary>
+        <p>Kyllä. Avaa <strong>Asetukset → Tuo harjoituksia CSV:stä</strong>, valitse Hevy-yhteensopiva CSV-tiedosto ja tarkista esikatselu ennen tallennusta.</p>
+      </details>
+      <details>
+        <summary>Voinko käyttää maksutonta tekoälyä?</summary>
+        <p>Kyllä. Reeni ei vaadi maksullista tilausta tai API-avainta. Voit jakaa pyynnön esimerkiksi ChatGPT:lle tai Geminille tiedostona tai painikkeella <strong>Jaa tekstinä</strong>. Palvelun omat käyttörajat voivat vaihdella. Jos koko historia ei mahdu mukaan, kokeile 30 tai 60 päivän jaksoa.</p>
+        <p>Jos Reeni ilmoittaa ohjelman muotovirheestä, voit kopioida korjauspyynnön samaan tekoälykeskusteluun.</p>
+      </details>
+      <details id="ensimmainen-ohjelma">
+        <summary>Mitä kirjoitan ensimmäiseen ohjelmapyyntöön?</summary>
+        <p>Voit pyytää ohjelman, vaikka et olisi vielä kirjannut harjoituksia. Avaa <strong>Treeni → Tekoälyvalmennus → Uusi ohjelma</strong> ja kuvaa lähtötilanteesi Omat toiveet ohjelmalle -kentässä.</p>
+        <blockquote>Olen aloittelija ja haluan kehittää koko kehon voimaa. Treenaan kotona kahdesti viikossa, 45 minuuttia kerrallaan. Minulla on vain käsipainot.</blockquote>
+        <p>Tarkista esikatselussa, että ehdotetut liikkeet sopivat välineillesi. Kun vertailukelpoista kuormahistoriaa ei ole, Reeni ohjeistaa tekoälyä jättämään painon avoimeksi. Valitset aloituspainon ensimmäisessä harjoituksessa.</p>
+      </details>
+      <details>
+        <summary>Säilyvätkö tietoni, jos vaihdan puhelinta?</summary>
+        <p>Ota ensin varmuuskopio kohdasta <strong>Asetukset → Varmuuskopiot ja palautus</strong>. Siirrä tiedosto turvallisesti uuteen puhelimeen ja palauta se samasta valikosta. <a href="privacy-policy.html">Lue tietosuojaseloste</a>.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CLOSED TESTING CTA -->
+  <section id="testaus" class="section wrap">
+    <div class="cta-banner">
+      <div class="cta-copy">
+        <h2>Suljettu testaus Google Playssa</h2>
+        <p>Testiryhmän sovellusversio voi poiketa esittelyssä kuvatusta.</p>
+        <div class="cta-buttons">
+          <a class="btn btn-primary" href="mailto:Northdial.support@gmail.com?subject=Reeni%20%E2%80%93%20testikutsu&amp;body=Hei!%20Haluaisin%20mukaan%20Reenin%20suljettuun%20testaukseen%20Google%20Playssa.">
+            Pyydä testikutsu
+            <svg aria-hidden="true"><use href="#ic-arrow"/></svg>
+          </a>
+          <button type="button" class="btn btn-ghost" id="copyEmailBtn" data-email="Northdial.support@gmail.com">
+            <svg aria-hidden="true"><use href="#ic-copy"/></svg>
+            <span aria-live="polite">Kopioi osoite</span>
+          </button>
+        </div>
+        <p class="cta-note">Android 8.0 tai uudempi · Maksuton testaus</p>
+        <ol class="cta-steps">
+          <li>Lähetä kutsupyyntö osoitteeseen <strong>Northdial.support@gmail.com</strong>. Käytä Google Play -tilisi sähköpostiosoitetta.</li>
+          <li>Kun sinut on lisätty testiryhmään, saat liittymislinkin sähköpostitse. Avaa linkki samalla Google-tilillä ja asenna Reeni Google Playsta.</li>
+        </ol>
+        <p class="invite-privacy">Poistamme sähköpostiosoitteesi, kun poistut testiryhmästä tai testaus päättyy. <a href="privacy-policy.html#testikutsu">Näin käsittelemme testikutsuja</a></p>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer wrap">
+  <div class="footer-brand">
+    <img src="kuvat/icon-512.png" width="28" height="28" alt="">
+    <span>© 2026 Northdial · Reeni</span>
+  </div>
+  <div class="footer-links">
+    <a href="privacy-policy.html">Tietosuojaseloste</a>
+    <a href="mailto:Northdial.support@gmail.com">Northdial.support@gmail.com</a>
+    <a href="#alku">Takaisin alkuun ↑</a>
+  </div>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Kuvakaappauksen esikatselu">
+  <div class="lightbox-bar">
+    <span class="lightbox-caption" id="lightboxCaption" aria-live="polite"></span>
+    <button type="button" class="icon-btn" id="lightboxClose" aria-label="Sulje kuva">×</button>
+  </div>
+  <div class="lightbox-stage">
+    <button type="button" class="icon-btn nav-prev" id="lightboxPrev" aria-label="Edellinen kuva">
+      <svg aria-hidden="true"><use href="#ic-arrow"/></svg>
+    </button>
+    <img id="lightboxImg" alt="">
+    <button type="button" class="icon-btn nav-next" id="lightboxNext" aria-label="Seuraava kuva">
+      <svg aria-hidden="true"><use href="#ic-arrow"/></svg>
+    </button>
+  </div>
+</dialog>
+
+</body>
+</html>

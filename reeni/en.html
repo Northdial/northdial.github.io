@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reeni – workout planning and tracking for Android</title>
+  <meta name="description" content="Log workouts, track progress and plan programs. Reeni prepares training data for AI analysis and imports the resulting program into the app.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Reeni – workout planning and tracking for Android">
+  <meta property="og:description" content="Training programs, set logging, progress charts and training analysis with an AI service of your choice.">
+  <link rel="canonical" href="https://northdial.github.io/reeni/en.html">
+  <meta property="og:url" content="https://northdial.github.io/reeni/en.html">
+  <meta property="og:image" content="https://northdial.github.io/reeni/kuvat/icon-512.png">
+  <meta property="og:image:alt" content="Reeni app icon">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta name="theme-color" content="#051d15">
+  <link rel="icon" href="kuvat/icon-512.png">
+  <link rel="alternate" hreflang="fi" href="index.html">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body id="alku">
+
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="sr-svg" aria-hidden="true">
+  <symbol id="ic-zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></symbol>
+  <symbol id="ic-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="ic-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M4.9 4.9l1.8 1.8m10.6 10.6 1.8 1.8M2 12h2.5M19.5 12H22M4.9 19.1l1.8-1.8m10.6-10.6 1.8-1.8"/></symbol>
+  <symbol id="ic-moon" viewBox="0 0 24 24"><path d="M20.4 14.5A8.5 8.5 0 1 1 9.5 3.6a7 7 0 0 0 10.9 10.9Z"/></symbol>
+  <symbol id="ic-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 4.6 3 8.1 7 9.5 4-1.4 7-4.9 7-9.5V6l-7-3Z"/><path d="m9.2 12.2 2 2 3.8-4.2"/></symbol>
+  <symbol id="ic-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+</svg>
+
+<a class="skip-link" href="#sisalto">Skip to main content</a>
+
+<header class="site-header">
+  <nav class="wrap nav-bar" aria-label="Main navigation">
+    <a class="brand" href="#alku">
+      <img src="kuvat/icon-512.png" width="40" height="40" alt="">
+      <span>Reeni</span>
+    </a>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#ominaisuudet">Features</a>
+      <a href="#tekoaly">AI coaching</a>
+      <a href="#kuvat">Screenshots</a>
+      <a href="#yksityisyys">Privacy</a>
+      <a href="#tuki">Help</a>
+    </div>
+
+    <div class="nav-actions">
+      <a class="language-link" href="index.html" hreflang="fi" lang="fi" aria-label="Suomi">FI</a>
+      <button type="button" class="theme-toggle" id="themeToggle" aria-pressed="false" aria-label="Light theme">
+        <svg class="ic-light" aria-hidden="true"><use href="#ic-sun"/></svg>
+        <svg class="ic-dark" aria-hidden="true"><use href="#ic-moon"/></svg>
+        <span class="theme-label">Light</span>
+      </button>
+      <a class="btn btn-primary btn-sm" href="#testaus">
+        Testing
+        <svg aria-hidden="true"><use href="#ic-arrow"/></svg>
+      </a>
+      <button type="button" class="menu-button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main id="sisalto">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>Workout planning and tracking</h1>
+        <p class="lead">Reeni is an Android app for building programs, logging gym sessions and other exercise, and tracking lifting loads and body weight. You can also analyze your training with an AI service of your choice and import the program it proposes into Reeni.</p>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#ominaisuudet">
+            Features
+            <svg aria-hidden="true"><use href="#ic-arrow"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#tekoaly">
+            AI coaching
+          </a>
+        </div>
+
+      </div>
+
+      <div class="hero-stage">
+        <div class="phone-stage">
+          <button type="button" class="phone-frame" aria-haspopup="dialog">
+            <svg class="zoom" aria-hidden="true"><use href="#ic-zoom"/></svg>
+            <img id="heroPhoneImg" src="kuvat/pienet/etusivu-tumma.webp"
+                 alt="Home screen with male character, dark theme" width="1080" height="2400" fetchpriority="high">
+          </button>
+          <button type="button" class="phone-frame" aria-haspopup="dialog">
+            <svg class="zoom" aria-hidden="true"><use href="#ic-zoom"/></svg>
+            <img id="secondPhoneImg" src="kuvat/pienet/etusivu-nainen-tumma.webp"
+                 alt="Home screen with female character, dark theme" width="1080" height="2400" fetchpriority="high">
+          </button>
+        </div>
+
+        <div class="stage-tabs" role="group" aria-label="Choose an app screen">
+          <button type="button" class="stage-tab is-active" aria-pressed="true" data-view="etusivu">Home</button>
+          <button type="button" class="stage-tab" aria-pressed="false" data-view="historia">Quick history</button>
+          <button type="button" class="stage-tab" aria-pressed="false" data-view="viikko">Week</button>
+          <button type="button" class="stage-tab" aria-pressed="false" data-view="ohje">Exercise guide</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ominaisuudet" class="section wrap">
+    <div class="section-head">
+      <h2>Training programs, logging and progress</h2>
+    </div>
+    <div class="journey">
+      <article>
+        <a href="kuvat/viikko-vaalea.webp" aria-label="Enlarge the weekly plan"><img src="kuvat/pienet/viikko-vaalea.webp" loading="lazy" alt="Weekly plan and option to start a make-up workout"></a>
+        <h3>Program and weekly plan</h3>
+        <p>Build a program and assign exercises to training days. The weekly view shows completed and remaining work.</p>
+      </article>
+      <article>
+        <a href="kuvat/historia-tumma.webp" aria-label="Enlarge quick history"><img src="kuvat/pienet/historia-tumma.webp" loading="lazy" alt="Previous bench press sets and notes"></a>
+        <h3>Logging sets</h3>
+        <p>Log weight and reps, with optional reps in reserve (RIR). The exercise history button shows the five most recent sessions. Marking a set complete starts the rest timer.</p>
+      </article>
+      <article>
+        <a href="kuvat/kehitys.webp" aria-label="Enlarge the progress chart"><img src="kuvat/pienet/kehitys.webp" loading="lazy" alt="Weekly total lifting volume"></a>
+        <h3>History and progress charts</h3>
+        <p>Browse workouts in a list or monthly calendar. Track total lifting volume, the heaviest set for an exercise and its estimated one-rep max.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap extras" aria-labelledby="extras-title">
+    <h2 id="extras-title">Other features</h2>
+    <dl>
+      <div>
+        <dt id="liikekirjasto"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Exercise library</dt>
+        <dd>The library comes with 165 exercises and supports custom entries. Reeni’s own illustrations show the start and end positions for 24 exercises. <a href="kuvat/ohje-vaalea.webp">View the back squat guide</a>.</dd>
+      </div>
+      <div>
+        <dt><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m2 18 7-7 4 4 9-10m-7 0h7v7"/></svg>Set-by-set progression</dt>
+        <dd>Reeni compares sets with previous performances and suggests the next weight or rep count for an exercise in your program. You can apply the suggestion during the workout.</dd>
+      </div>
+      <div>
+        <dt><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M7 9q5-4 10 0m-5 3 2-4"/></svg>Body weight tracking</dt>
+        <dd>Log your weight and track changes over time. You can hide this section in the app.</dd>
+      </div>
+      <div>
+        <dt><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h4c4 0 6 12 10 12h4m-3-3 3 3-3 3M3 18h4l2-2m6-8 2-2h4m-3-3 3 3-3 3"/></svg>Alternative exercises and make-up workouts</dt>
+        <dd>Assign up to two alternatives to a main exercise. Combine exercises or sets missed during the week into a make-up workout.</dd>
+      </div>
+      <div>
+        <dt><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Import from Hevy</dt>
+        <dd>Import past workouts from a Hevy-compatible CSV file and review them before saving.</dd>
+      </div>
+    </dl>
+  </section>
+
+  <!-- AI COACHING — BLUE-SILVER AURORA SECTION -->
+  <section id="tekoaly" class="section wrap">
+    <div class="ai-showcase">
+      <svg class="ai-waves" viewBox="0 0 1200 720" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="auroraBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0"/>
+            <stop offset="38%" stop-color="#3b82f6" stop-opacity="0.72"/>
+            <stop offset="70%" stop-color="#7dd3fc" stop-opacity="0.85"/>
+            <stop offset="100%" stop-color="#e2ecff" stop-opacity="0.35"/>
+          </linearGradient>
+          <linearGradient id="auroraSilver" x1="0%" y1="100%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#60a5fa" stop-opacity="0"/>
+            <stop offset="50%" stop-color="#e2e8f0" stop-opacity="0.75"/>
+            <stop offset="100%" stop-color="#93c5fd" stop-opacity="0"/>
+          </linearGradient>
+          <filter id="aiBlur" x="-30%" y="-30%" width="160%" height="160%">
+            <feGaussianBlur stdDeviation="28"/>
+          </filter>
+        </defs>
+        <path d="M-80 620 C 260 540, 480 280, 1280 80" fill="none" stroke="url(#auroraBlue)" stroke-width="92" filter="url(#aiBlur)" opacity="0.65"/>
+        <path d="M-40 660 C 340 590, 620 340, 1260 150" fill="none" stroke="url(#auroraSilver)" stroke-width="46" filter="url(#aiBlur)" opacity="0.5"/>
+        <path class="wave-ribbon" d="M-40 600 C 310 520, 560 280, 1260 95" fill="none" stroke="url(#auroraSilver)" stroke-width="2" opacity="0.75"/>
+        <path class="wave-ribbon" d="M-20 632 C 350 560, 630 330, 1270 155" fill="none" stroke="url(#auroraBlue)" stroke-width="1.6" opacity="0.6"/>
+        <path class="wave-ribbon" d="M20 670 C 420 600, 710 390, 1290 230" fill="none" stroke="url(#auroraSilver)" stroke-width="1.2" opacity="0.45"/>
+      </svg>
+
+      <div class="ai-grid">
+        <div class="ai-copy">
+          <h2>AI-assisted training analysis and planning</h2>
+          <p class="ai-lead">Reeni organizes workouts from the selected period into structured JSON and adds analysis instructions. The export includes weekly set counts, exercise identifiers, muscle groups and equipment, plus logged reps, loads and effort ratings (RIR or RPE). Your current program, including its set targets and coaching notes, is included by default.</p>
+          <p class="ai-lead">The program request includes research-informed principles, such as progressing gradually and adjusting set volume to recovery. The aim is to help the AI interpret progress and propose a usable program by giving it more context than a workout log alone.</p>
+          <p class="ai-lead">Reeni prepares the data on your phone. You share it with an AI service of your choice, which produces the analysis or program. Reeni checks the imported program’s structure and exercise references. You decide whether the program suits you and confirm before saving.</p>
+          <div class="ai-mode-switch" role="group" aria-label="AI coaching tab">
+            <button type="button" class="ai-pill" data-ai-view="tekoaly" aria-controls="analysisSteps aiPhoneImg">Analyze</button>
+            <button type="button" class="ai-pill is-active" data-ai-view="tekoaly-ohjelma" aria-controls="programSteps aiPhoneImg">New program</button>
+          </div>
+          <div id="analysisSteps" hidden>
+            <ol class="ai-steps">
+              <li><span class="step-num">1</span>
+                <div><strong>Select a period</strong><p>Open Training → AI coaching → Analyze (Treeni → Tekoälyvalmennus → Analysoi). Select a period, such as 30 days, and review the data in Advanced settings (Lisäasetukset).</p></div>
+              </li>
+              <li><span class="step-num">2</span>
+                <div><strong>Share the export and ask a question</strong><p>Share the file or text with your chosen AI service. For example, ask “How is my training volume distributed across muscle groups?”</p></div>
+              </li>
+              <li><span class="step-num">3</span>
+                <div><strong>Review the response</strong><p>Compare the findings with your workouts. After sharing JSON, use “Tee tämän analyysin pohjalta uusi ohjelma” to request a new program in the same conversation.</p></div>
+              </li>
+            </ol>
+          </div>
+          <div id="programSteps">
+            <ol class="ai-steps">
+              <li><span class="step-num">1</span>
+                <div><strong>Describe your starting point</strong><p>In New program (Uusi ohjelma), enter your goals, time, equipment and any constraints. The default period is 60 days. Choose <strong>No history</strong> (Ilman historiaa) to prepare a request with your preferences and active exercise library, including your own exercises.</p></div>
+              </li>
+              <li><span class="step-num">2</span>
+                <div><strong>Share the program request</strong><p>Reeni includes your active exercise library and asks for a response in the JSON format the app supports.</p></div>
+              </li>
+              <li><span class="step-num">3</span>
+                <div><strong>Import the program into Reeni</strong><p>Paste the response from your clipboard or import a JSON file. Review exercises, sets and rep ranges in the preview. The saved program appears under Training programs (Harjoitusohjelmat).</p></div>
+              </li>
+            </ol>
+            <a class="ai-example" href="#ensimmainen-ohjelma">Example program request</a>
+          </div>
+        </div>
+
+        <div class="ai-visual">
+          <button type="button" class="ai-phone-wrap" aria-haspopup="dialog">
+            <svg class="zoom" aria-hidden="true"><use href="#ic-zoom"/></svg>
+            <img id="aiPhoneImg"
+                 src="kuvat/pienet/tekoaly-ohjelma-tumma.webp"
+                 alt="New program, dark theme"
+                 width="1080" height="2400" loading="lazy">
+          </button>
+          <div class="ai-mode-switch" role="group" aria-label="AI coaching preview theme">
+            <button type="button" class="ai-pill is-active" data-ai-theme="dark">Dark</button>
+            <button type="button" class="ai-pill" data-ai-theme="light">Light</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="kuvat" class="section wrap">
+    <div class="gallery-head">
+      <div>
+        <h2>Screenshots</h2>
+        <p>The screenshots show the Finnish app interface.</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="Filter screenshots">
+        <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="dark">Dark</button>
+        <button type="button" class="filter-btn" data-filter="light">Light</button>
+        <button type="button" class="filter-btn" data-filter="ai">AI</button>
+      </div>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid"></div>
+    <button class="btn btn-ghost more" type="button" aria-controls="galleryGrid" aria-expanded="false">Show all screenshots</button>
+  </section>
+
+  <!-- PRIVACY -->
+  <section id="yksityisyys" class="section wrap">
+    <div class="privacy-panel">
+      <div class="privacy-main">
+        <h2>Privacy</h2>
+        <p>
+          Workout logging and progress tracking run locally on your device without a Reeni account, ads, analytics or internet permission.
+        </p>
+        <a class="text-link" href="privacy-policy-en.html">
+          Read the privacy policy
+          <svg aria-hidden="true"><use href="#ic-arrow"/></svg>
+        </a>
+      </div>
+
+      <ul class="privacy-list">
+        <li>
+          <svg aria-hidden="true"><use href="#ic-shield"/></svg>
+          <div>
+            <strong>Data export</strong>
+            <span>You can export your workout history as CSV for use in a spreadsheet.</span>
+          </div>
+        </li>
+        <li>
+          <svg aria-hidden="true"><use href="#ic-shield"/></svg>
+          <div>
+            <strong>Backups</strong>
+            <span>Save a backup to your phone or to a location such as Google Drive. Keep the file somewhere only you can access.</span>
+          </div>
+        </li>
+        <li>
+          <svg aria-hidden="true"><use href="#ic-shield"/></svg>
+          <div>
+            <strong>Sharing with AI</strong>
+            <span>Review the selected data before sharing. The AI service handles the data you share under its own terms.</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="tuki" class="section wrap faq-grid">
+    <div class="faq-intro">
+      <h2>User guides and frequently asked questions</h2>
+      <p>The in-app guide is in Settings (Asetukset). The <a class="text-link" href="#tekoaly">AI coaching section</a> walks through analysis and program import.</p>
+      <a class="text-link" href="mailto:Northdial.support@gmail.com?subject=Reeni%20%E2%80%93%20feedback">
+        Email support
+        <svg aria-hidden="true"><use href="#ic-arrow"/></svg>
+      </a>
+    </div>
+
+    <div class="faq-list">
+      <details>
+        <summary>What phone do I need to test Reeni?</summary>
+        <p>You need Android 8.0 or later and a Google Play account. Closed testing is free. <a href="#testaus">Request an invitation</a>.</p>
+      </details>
+      <details>
+        <summary>How do I leave the test?</summary>
+        <p>You can leave anytime. <a href="mailto:Northdial.support@gmail.com?subject=Reeni%20%E2%80%93%20leave%20testing">Email us</a> from the same address you used to join. We’ll remove your address from the test group. Back up your workouts before uninstalling the app.</p>
+      </details>
+      <details>
+        <summary>How do I start my first workout?</summary>
+        <p>Choose <strong>Treeni → Luo harjoitus</strong> (Training → Create workout) and pick exercises from the library of 165 exercises. Tap <strong>Aloita</strong> (Start), log weight and reps and mark the set complete. To finish the workout, tap <strong>Lopeta</strong> (Finish) in the top bar.</p>
+      </details>
+      <details>
+        <summary>Do I need internet access at the gym?</summary>
+        <p>Workout logging, progress charts and the <a href="#liikekirjasto">exercise library</a> work offline. Downloading from Google Play and using an external online AI service require a connection.</p>
+      </details>
+      <details>
+        <summary>How do I see previous sets during a workout?</summary>
+        <p>Open the exercise and tap the history button. The five most recent sessions include notes and RIR and RPE values where recorded. You can hide warm-up sets. Close history to resume logging.</p>
+      </details>
+      <details>
+        <summary>What do the set labels mean?</summary>
+        <p>L1 and L2 are warm-up sets. Working sets are numbered starting at 1. D marks a drop set and F marks a set taken to failure.</p>
+      </details>
+      <details>
+        <summary>Can I import workouts from Hevy?</summary>
+        <p>Yes. Open <strong>Asetukset → Tuo harjoituksia CSV:stä</strong> (Settings → Import workouts from CSV), select a Hevy-compatible CSV and review the preview before saving.</p>
+      </details>
+      <details>
+        <summary>Can I use a free AI account?</summary>
+        <p>Yes. Reeni requires neither a paid subscription nor an API key. You can share the request with ChatGPT or Gemini, for example, as a file or via <strong>Jaa tekstinä</strong> (Share as text). Usage limits vary by service. If your full history is too large, try a 30- or 60-day period.</p>
+        <p>If Reeni flags a program format error, you can copy a correction request into the same AI conversation.</p>
+      </details>
+      <details id="ensimmainen-ohjelma">
+        <summary>What should I put in my first program request?</summary>
+        <p>You can request a program before logging any workouts. Open <strong>Treeni → Tekoälyvalmennus → Uusi ohjelma</strong> (Training → AI coaching → New program) and describe your starting point in the program preferences field (Omat toiveet ohjelmalle).</p>
+        <blockquote>I’m a beginner and want to build full-body strength. I train at home twice a week for 45 minutes each time. I only have dumbbells.</blockquote>
+        <p>In the preview, check that the proposed exercises suit your equipment. When there is no comparable lifting history, Reeni asks the AI to leave the load unspecified. You choose the starting weight in the first workout.</p>
+      </details>
+      <details>
+        <summary>Can I keep my data when I switch phones?</summary>
+        <p>Create a backup under <strong>Asetukset → Varmuuskopiot ja palautus</strong> (Settings → Backup and restore). Transfer the file securely to the new phone and restore it from the same menu. <a href="privacy-policy-en.html">Read the privacy policy</a>.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CLOSED TESTING CTA -->
+  <section id="testaus" class="section wrap">
+    <div class="cta-banner">
+      <div class="cta-copy">
+        <h2>Closed testing on Google Play</h2>
+        <p>The version available to the test group may differ from the one described here.</p>
+        <div class="cta-buttons">
+          <a class="btn btn-primary" href="mailto:Northdial.support@gmail.com?subject=Reeni%20%E2%80%93%20test%20invitation&amp;body=Hello%21%20I%20would%20like%20to%20join%20the%20Reeni%20closed%20test%20on%20Google%20Play.">
+            Request an invitation
+            <svg aria-hidden="true"><use href="#ic-arrow"/></svg>
+          </a>
+          <button type="button" class="btn btn-ghost" id="copyEmailBtn" data-email="Northdial.support@gmail.com">
+            <svg aria-hidden="true"><use href="#ic-copy"/></svg>
+            <span aria-live="polite">Copy address</span>
+          </button>
+        </div>
+        <p class="cta-note">Android 8.0 or later · Free testing</p>
+        <ol class="cta-steps">
+          <li>Send an invitation request to <strong>Northdial.support@gmail.com</strong> using the email address for your Google Play account.</li>
+          <li>Once you’re added to the test group, you’ll receive a link by email. Open it with the same Google account and install Reeni from Google Play.</li>
+        </ol>
+        <p class="invite-privacy">We delete your email address when you leave the test group or when testing ends. <a href="privacy-policy-en.html#testikutsu">How test invitations are handled</a></p>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer wrap">
+  <div class="footer-brand">
+    <img src="kuvat/icon-512.png" width="28" height="28" alt="">
+    <span>© 2026 Northdial · Reeni</span>
+  </div>
+  <div class="footer-links">
+    <a href="privacy-policy-en.html">Privacy policy</a>
+    <a href="mailto:Northdial.support@gmail.com">Northdial.support@gmail.com</a>
+    <a href="#alku">Back to top ↑</a>
+  </div>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Screenshot preview">
+  <div class="lightbox-bar">
+    <span class="lightbox-caption" id="lightboxCaption" aria-live="polite"></span>
+    <button type="button" class="icon-btn" id="lightboxClose" aria-label="Close image">×</button>
+  </div>
+  <div class="lightbox-stage">
+    <button type="button" class="icon-btn nav-prev" id="lightboxPrev" aria-label="Previous image">
+      <svg aria-hidden="true"><use href="#ic-arrow"/></svg>
+    </button>
+    <img id="lightboxImg" alt="">
+    <button type="button" class="icon-btn nav-next" id="lightboxNext" aria-label="Next image">
+      <svg aria-hidden="true"><use href="#ic-arrow"/></svg>
+    </button>
+  </div>
+</dialog>
+
+</body>
+</html>

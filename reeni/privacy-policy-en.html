@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reeni — Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8f5;
+      --surface: #ffffff;
+      --text: #1b241c;
+      --muted: #4b5a4e;
+      --accent: #2d6a4f;
+      --border: #dce3dc;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111612;
+        --surface: #182019;
+        --text: #e7eee8;
+        --muted: #aab8ac;
+        --accent: #6fcf97;
+        --border: #2a362c;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      background: var(--bg);
+      color: var(--text);
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.85rem;
+      line-height: 1.25;
+    }
+    h2 {
+      margin-top: 1.75rem;
+      font-size: 1.2rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
+    .meta strong { color: var(--text); }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.5rem; }
+    a { color: var(--accent); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      padding: 0.1em 0.35em;
+      border-radius: 4px;
+      background: rgba(127, 127, 127, 0.14);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Reeni — Privacy Policy</h1>
+    <p class="meta">
+      <strong>Last updated:</strong> December 17, 2026<br />
+      <strong>App:</strong> Reeni (<code>com.northdial.fit</code>)<br />
+      <strong>Publisher:</strong> Northdial<br />
+      <strong>Contact:</strong> <a href="mailto:Northdial.support@gmail.com">Northdial.support@gmail.com</a>
+    </p>
+    <p>
+      This Privacy Policy applies to the <strong>Reeni</strong> Android application
+      (<code>com.northdial.fit</code>) distributed on Google Play.
+    </p>
+
+    <h2>1. Local storage and processing</h2>
+    <p>
+      Reeni is a local-first workout and body-weight tracking journal. The app
+      <strong>does not require an account</strong>, <strong>contains no ads or analytics</strong>,
+      and <strong>does not transmit your personal data or workout and weight entries to the
+      publisher's or third-party servers</strong>.
+    </p>
+    <p>
+      All data you enter into the app is stored locally in your Android device's app-private
+      database and preferences.
+      Android's automatic cloud backup is disabled. On Android 12 and later, Reeni's data extraction rules also exclude its database, files and preferences from Android's device-to-device transfer.
+    </p>
+
+    <h2>2. Data Processed Locally on Your Device</h2>
+    <p>The app only processes the data you choose to record or import:</p>
+    <ul>
+      <li><strong>Workout data:</strong> training programs, exercises, completed sets, weights, repetitions, durations, RIR estimates, personal notes, and other logged activities.</li>
+      <li><strong>Weight tracking:</strong> body-weight entries and optional local measurement date entries you record.</li>
+      <li><strong>App settings:</strong> theme, launcher icon, section visibility, and rest timer preferences.</li>
+    </ul>
+    <p>
+      This data is processed solely to provide the app's core functionality (workout logging,
+      progress tracking, rest timer, and user-initiated export and backup).
+    </p>
+
+    <h2>3. Permissions and Device Features</h2>
+    <p>
+      The Google Play version of Reeni (<code>com.northdial.fit</code>) does not request
+      <code>INTERNET</code>, camera, or Health Connect read permissions.
+      The following permissions control access to user-facing features:
+    </p>
+    <ul>
+      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> optional permission used solely to display the workout rest timer notification.</li>
+      <li><strong>Exact alarms (<code>SCHEDULE_EXACT_ALARM</code>):</strong> optional system setting for accurate rest timer notifications during a workout. If not granted, the rest timer falls back to Android's standard scheduling path without blocking app usage.</li>
+    </ul>
+
+    <h2>4. Data Sharing, Export, and Backups</h2>
+    <p>
+      Reeni never shares your data automatically. Data leaves the app <strong>only when you
+      explicitly initiate an export or share action</strong>:
+    </p>
+    <ul>
+      <li>
+        <strong>Backups and CSV export:</strong> You can save your workout and weight data as a
+        local JSON/GZIP backup or CSV file to a location of your choice (such as device storage or
+        your own cloud drive via the Android file picker). Backup files contain your entries in
+        plain text, so store them securely.
+      </li>
+      <li>
+        <strong>AI Coaching (optional):</strong>
+        Reeni prepares an analysis export (JSON or CSV) or a program request (JSON) on your phone.
+        You select which data to include and decide whether to share a file or text with an app or
+        online service. By default, the analysis includes workouts from the selected period and your
+        current program with its coaching notes. Personal workout and exercise notes and body-weight
+        entries are optional. Starting with version 0.2.54, a <strong>No history</strong> program
+        request includes your preferences and active exercise library, including your own exercises. Workouts, previous
+        programs, notes and measurements are excluded from this request. The external service
+        handles the data you share under its own terms. Reeni checks the structure and exercise
+        references of a program you import on your device.
+      </li>
+    </ul>
+
+    <h2>5. Data Retention and Deletion</h2>
+    <p>Your data remains on your device only for as long as you keep it:</p>
+    <ul>
+      <li>You can delete individual workouts, programs, exercises, and weight entries directly inside the app.</li>
+      <li>Hiding a section in app settings keeps your recorded data on the device until you delete it or uninstall the app.</li>
+      <li>Uninstalling Reeni or clearing app data in Android system settings permanently deletes all local app data (excluding any backup or export files you previously saved elsewhere).</li>
+    </ul>
+
+    <h2>6. Children</h2>
+    <p>
+      Reeni is intended for general fitness and workout tracking and is not directed at children
+      under 13. The app does not collect personal information from any user.
+    </p>
+
+    <h2>7. Support and Contact</h2>
+    <p>
+      If you contact us by email at
+      <a href="mailto:Northdial.support@gmail.com">Northdial.support@gmail.com</a> (for example,
+      via the <em>About Reeni &amp; Feedback</em> screen), your email client is pre-filled only
+      with the app version, Android version, and device model. Workout, weight, or health entries
+      are never attached automatically. We use your message and email address solely to respond to
+      your feedback or support request.
+    </p>
+
+    <h3 id="testikutsu">Closed testing invitations</h3>
+    <p>
+      When you request a closed testing invitation by email, Northdial uses the email address of
+      your Google Play account to send your invitation and manage the test group. We add the
+      address to the tester list in Google Play so you can join.
+    </p>
+    <p>
+      We delete the address we saved for the invitation when you leave the test group or when
+      testing ends. To request removal, email us from the account you used to join.
+    </p>
+
+    <h2>8. Third-Party Data and Licenses</h2>
+    <p>
+      The built-in exercise library uses offline RepDB data (<em>Exercise data by RepDB,
+      repdb.co</em>, RepDB Free Tier License v1.0). Attribution and license details are displayed
+      in the app's <em>About Reeni &amp; Feedback</em> screen and exercise library.
+    </p>
+
+    <h2>9. Changes to This Privacy Policy</h2>
+    <p>
+      If future updates introduce features that change how data is handled, this Privacy Policy
+      will be updated before those changes are released. The most recent version is always
+      available at the published Privacy Policy URL.
+    </p>
+  </main>
+</body>
+</html>

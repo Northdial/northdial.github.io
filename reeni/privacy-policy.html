@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reeni — Tietosuojaseloste</title>
+  <style>
+    body { overflow-wrap: anywhere; }
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8f5;
+      --surface: #ffffff;
+      --text: #1b241c;
+      --muted: #4b5a4e;
+      --accent: #2d6a4f;
+      --border: #dce3dc;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111612;
+        --surface: #182019;
+        --text: #e7eee8;
+        --muted: #aab8ac;
+        --accent: #6fcf97;
+        --border: #2a362c;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      background: var(--bg);
+      color: var(--text);
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.85rem;
+      line-height: 1.25;
+    }
+    h2 {
+      margin-top: 1.75rem;
+      font-size: 1.2rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
+    .meta strong { color: var(--text); }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.5rem; }
+    a { color: var(--accent); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      padding: 0.1em 0.35em;
+      border-radius: 4px;
+      background: rgba(127, 127, 127, 0.14);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Reeni — Tietosuojaseloste</h1>
+    <p class="meta">
+      <strong>Päivitetty:</strong> 17.12.2026<br />
+      <strong>Sovellus:</strong> Reeni (<code>com.northdial.fit</code>)<br />
+      <strong>Julkaisija:</strong> Northdial<br />
+      <strong>Yhteystieto:</strong> <a href="mailto:Northdial.support@gmail.com">Northdial.support@gmail.com</a>
+    </p>
+    <p>
+      Tämä tietosuojaseloste koskee Google Playssa julkaistavaa <strong>Reeni</strong>-Android-sovellusta
+      (<code>com.northdial.fit</code>).
+    </p>
+
+    <h2>1. Paikallinen tallennus ja käsittely</h2>
+    <p>
+      Reeni on paikallisesti toimiva harjoittelu- ja painonseurantapäiväkirja. Sovellus
+      <strong>ei vaadi käyttäjätiliä</strong>, <strong>ei sisällä mainoksia tai analytiikkaa</strong>,
+      eikä <strong>lähetä henkilökohtaisia tietojasi tai harjoitus- ja painokirjauksiasi julkaisijan
+      tai kolmansien osapuolten palvelimille</strong>.
+    </p>
+    <p>
+      Kaikki sovellukseen syöttämäsi tiedot tallennetaan paikallisesti oman Android-laitteesi
+      sovelluskohtaiseen tietokantaan ja asetuksiin.
+      Androidin automaattinen pilvivarmuuskopiointi on poistettu käytöstä. Android 12:ssa ja uudemmissa Reenin tiedonsiirtosäännöt sulkevat sovelluksen tietokannan, tiedostot ja asetukset pois myös Androidin laitesiirrosta.
+    </p>
+
+    <h2>2. Mitä tietoja sovellus käsittelee paikallisesti</h2>
+    <p>Sovellus käsittelee laitteellasi vain niitä tietoja, jotka itse tallennat tai tuot sovellukseen:</p>
+    <ul>
+      <li><strong>Harjoitustiedot:</strong> harjoitusohjelmat, liikkeet, tehdyt sarjat, painot, toistot, ajat, RIR-arviot, omat muistiinpanot ja muu liikunta.</li>
+      <li><strong>Painoseuranta:</strong> kirjaamasi kehonpainomerkinnät ja mahdolliset paikalliset mittauspäivämerkinnät.</li>
+      <li><strong>Sovellusasetukset:</strong> teema-, kuvake-, näkyvyys- ja palautusajastinasetukset.</li>
+    </ul>
+    <p>
+      Näitä tietoja käsitellään yksinomaan sovelluksen oman toiminnallisuuden (harjoittelun kirjaus,
+      kehitysseuranta, palautusajastin sekä käyttäjän pyytämä vienti ja varmuuskopiointi) toteuttamiseksi.
+    </p>
+
+    <h2>3. Luvat ja laiteominaisuudet</h2>
+    <p>
+      Google Playssa julkaistava Reeni-sovellus (<code>com.northdial.fit</code>) ei pyydä
+      verkkoyhteys- (<code>INTERNET</code>), kamera- tai Health Connect -lukuoikeuksia.
+      Seuraavat luvat koskevat käyttäjän hallitsemia toimintoja:
+    </p>
+    <ul>
+      <li><strong>Ilmoitukset (<code>POST_NOTIFICATIONS</code>):</strong> valinnainen lupa, jota käytetään vain harjoituksen palautusajastimen ilmoituksen näyttämiseen.</li>
+      <li><strong>Tarkka ajastus (<code>SCHEDULE_EXACT_ALARM</code>):</strong> valinnainen järjestelmäasetus palautusajastimen tarkkaa hälytysaikaa varten. Jos lupaa ei myönnetä, palautusajastin toimii Androidin tavanomaisella varapolulla ilman estettä.</li>
+    </ul>
+
+    <h2>4. Tietojen jakaminen, vienti ja varmuuskopiointi</h2>
+    <p>
+      Reeni ei jaa tietojasi automaattisesti kenellekään. Tietojen siirtäminen sovelluksen ulkopuolelle
+      tapahtuu <strong>vain silloin, kun itse käynnistät viennin tai jakamisen</strong>:
+    </p>
+    <ul>
+      <li>
+        <strong>Varmuuskopiot ja CSV-vienti:</strong> Voit tallentaa harjoitus- ja painotietosi
+        paikallisena JSON-/GZIP-varmuuskopiona tai CSV-tiedostona valitsemaasi sijaintiin (esimerkiksi
+        laitteen tiedostoihin tai omaan pilvitallennustilaasi Androidin tiedostonvalitsimen kautta).
+        Varmuuskopiot sisältävät kirjaukset selväkielisinä, joten säilytä ne huolellisesti.
+      </li>
+      <li>
+        <strong>Tekoälyvalmennus (valinnainen):</strong>
+        Reeni muodostaa analyysiaineiston (JSON tai CSV) tai ohjelmapyynnön (JSON) puhelimellasi.
+        Valitset mukaan tulevat tiedot ja päätät, jaatko tiedoston tai tekstin valitsemaasi
+        sovellukseen tai verkkopalveluun. Oletusanalyysi sisältää valitun jakson harjoitukset ja
+        nykyisen ohjelman valmennusmuistioineen. Omat treeni- ja liikemuistiinpanot sekä painotiedot
+        ovat valinnaisia. Versiosta 0.2.54 alkaen <strong>Ilman historiaa</strong> -ohjelmapyyntö
+        sisältää omat toiveesi ja aktiivisen liikekirjastosi, myös omat liikkeesi. Harjoitukset, aiemmat ohjelmat,
+        muistiinpanot ja mittaukset jäävät tästä pyynnöstä pois. Ulkoinen palvelu käsittelee sille
+        jakamasi tiedot omien ehtojensa mukaan. Reeni tarkistaa takaisin tuodun ohjelman rakenteen
+        ja liikkeet laitteellasi.
+      </li>
+    </ul>
+
+    <h2>5. Tietojen säilyttäminen ja poistaminen</h2>
+    <p>Tietosi säilyvät vain omalla laitteellasi niin kauan kuin haluat:</p>
+    <ul>
+      <li>Voit poistaa yksittäisiä harjoituksia, ohjelmia, liikkeitä ja painomerkintöjä suoraan sovelluksessa.</li>
+      <li>Sovelluksen asetuksista tehdyn osion piilottamisen yhteydessä tiedot säilyvät laitteella, kunnes poistat ne tai poistat sovelluksen.</li>
+      <li>Kun poistat Reeni-sovelluksen laitteeltasi tai tyhjennät sovelluksen tiedot Androidin asetuksista, kaikki sovelluksen paikallinen data poistuu pysyvästi (lukuun ottamatta niitä varmuuskopio- tai vientitiedostoja, jotka olet itse tallentanut erikseen muualle).</li>
+    </ul>
+
+    <h2>6. Lapset ja alaikäiset</h2>
+    <p>
+      Reeni on tarkoitettu yleiseen kuntoilu- ja harjoitteluseurantaan, eikä sitä ole suunnattu alle
+      13-vuotiaille lapsille. Sovellus ei kerää henkilötietoja keneltäkään käyttäjältä.
+    </p>
+
+    <h2>7. Asiakastuki ja yhteydenotot</h2>
+    <p>
+      Jos lähetät palautetta sähköpostitse osoitteeseen
+      <a href="mailto:Northdial.support@gmail.com">Northdial.support@gmail.com</a> (esimerkiksi sovelluksen
+      <em>Tietoa Reenistä ja palaute</em> -valikon kautta), sähköpostiohjelmaasi täytetään vain
+      sovelluksen versio, Android-versio ja laitteen malli. Harjoitus-, paino- tai terveystietoja ei
+      liitetä viestiin automaattisesti. Käsittelemme lähettämääsi viestiä ja sähköpostiosoitetta vain
+      palautteeseen tai tukipyyntöön vastaamiseksi.
+    </p>
+
+    <h3 id="testikutsu">Suljetun testauksen kutsut</h3>
+    <p>
+      Kun pyydät testikutsua sähköpostitse, Northdial käyttää Google Play -tilisi sähköpostiosoitetta
+      kutsun lähettämiseen ja testiryhmän hallintaan. Lisäämme osoitteen Google Playn
+      testaajaluetteloon, jotta voit liittyä testiin.
+    </p>
+    <p>
+      Poistamme kutsua varten tallennetun sähköpostiosoitteesi, kun poistut testiryhmästä
+      tai testaus päättyy. Voit pyytää poistamista milloin tahansa lähettämällä viestin testiin käyttämältäsi tililtä.
+      Yhteysosoite on
+      <a href="mailto:Northdial.support@gmail.com?subject=Reeni%20%E2%80%93%20testauksesta%20poistuminen">Northdial.support@gmail.com</a>.
+    </p>
+    <p><a href="index.html#testaus">Takaisin testausohjeisiin</a></p>
+
+    <h2>8. Lähdeaineistot ja lisenssit</h2>
+    <p>
+      Sovelluksen sisäänrakennettu liikekirjasto hyödyntää offline-tilassa toimivaa RepDB-aineistoa
+      (<em>Exercise data by RepDB, repdb.co</em>, RepDB Free Tier License v1.0). Lisenssi- ja
+      lähdemerkinnät ovat näkyvissä sovelluksen <em>Tietoa Reenistä ja palaute</em> -näkymässä sekä
+      liikekirjastossa.
+    </p>
+
+    <h2>9. Muutokset tähän tietosuojaselosteeseen</h2>
+    <p>
+      Jos sovellukseen lisätään myöhemmin ominaisuuksia, jotka muuttavat tietojen käsittelytapaa, tämä
+      tietosuojaseloste päivitetään ennen muutosten julkaisua. Ajantasaisin versio on aina saatavilla
+      julkaistusta tietosuojaselosteen osoitteesta.
+    </p>
+  </main>
+</body>
+</html>
