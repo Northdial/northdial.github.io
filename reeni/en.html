@@ -156,8 +156,8 @@
         <dd>Assign up to two alternatives to a main exercise. Combine exercises or sets missed during the week into a make-up workout.</dd>
       </div>
       <div>
-        <dt><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Import from Hevy</dt>
-        <dd>Import past workouts from a Hevy-compatible CSV file and review them before saving.</dd>
+        <dt><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Bring your workout history</dt>
+        <dd>Import past workouts from a supported Hevy, Strong or FitNotes Android CSV export and review them before saving.</dd>
       </div>
     </dl>
   </section>
@@ -284,7 +284,7 @@
           <svg aria-hidden="true"><use href="#ic-shield"/></svg>
           <div>
             <strong>Data export</strong>
-            <span>You can export your workout history as CSV for use in a spreadsheet.</span>
+            <span>Export workout history as CSV for spreadsheets. Use a JSON or .json.gz backup to restore your data.</span>
           </div>
         </li>
         <li>
@@ -342,8 +342,10 @@
         <p>L1 and L2 are warm-up sets. Working sets are numbered starting at 1. D marks a drop set and F marks a set taken to failure.</p>
       </details>
       <details>
-        <summary>Can I import workouts from Hevy?</summary>
-        <p>Yes. Open <strong>Asetukset → Tuo harjoituksia CSV:stä</strong> (Settings → Import workouts from CSV), select a Hevy-compatible CSV and review the preview before saving.</p>
+        <summary>How do I import past workouts?</summary>
+        <p>Open <strong>Asetukset → CSV-tuonti</strong> (Settings → CSV import) and choose Hevy, Strong or FitNotes Android. Follow the source-specific export instructions. Review the file, exercise matches and weight unit when prompted. The 10-column FitNotes Android Workout export lets you split sets from the same day into separate workouts. Import history shows past imports and when you can undo them.</p>
+        <p>FitNotes workouts saved with a date only appear in your workout history and its CSV export. The current AI Coaching analysis export skips them.</p>
+        <p>Hevy import was tested with a user’s real workout history. Strong and FitNotes imports were tested with synthetic data on an Android emulator. Compatibility across all source app versions and physical Android devices has yet to be verified comprehensively.</p>
       </details>
       <details>
         <summary>Can I use a free AI account?</summary>
