@@ -15,7 +15,7 @@
   <meta property="og:image:alt" content="Reeni app icon">
   <meta property="og:image:width" content="512">
   <meta property="og:image:height" content="512">
-  <meta name="theme-color" content="#051d15">
+  <meta name="theme-color" content="#0b1210">
   <link rel="icon" href="kuvat/icon-512.png">
   <link rel="alternate" hreflang="fi" href="index.html">
   <link rel="stylesheet" href="style.css">
@@ -93,19 +93,19 @@
         <div class="phone-stage">
           <button type="button" class="phone-frame" aria-haspopup="dialog">
             <svg class="zoom" aria-hidden="true"><use href="#ic-zoom"/></svg>
-            <img id="heroPhoneImg" src="kuvat/pienet/etusivu-tumma.webp"
-                 alt="Home screen with male character, dark theme" width="1080" height="2400" fetchpriority="high">
+            <img id="heroPhoneImg" src="kuvat/pienet/reeni-dark-etusivu.webp"
+                 alt="Reeni Dark home screen" width="1080" height="2400" fetchpriority="high">
           </button>
           <button type="button" class="phone-frame" aria-haspopup="dialog">
             <svg class="zoom" aria-hidden="true"><use href="#ic-zoom"/></svg>
-            <img id="secondPhoneImg" src="kuvat/pienet/etusivu-nainen-tumma.webp"
-                 alt="Home screen with female character, dark theme" width="1080" height="2400" fetchpriority="high">
+            <img id="secondPhoneImg" src="kuvat/pienet/reeni-dark-sarjakirjaus.webp"
+                 alt="Active workout, set logging and rest timer, Reeni Dark" width="1080" height="2400" fetchpriority="high">
           </button>
         </div>
 
         <div class="stage-tabs" role="group" aria-label="Choose an app screen">
           <button type="button" class="stage-tab is-active" aria-pressed="true" data-view="etusivu">Home</button>
-          <button type="button" class="stage-tab" aria-pressed="false" data-view="historia">Quick history</button>
+          <button type="button" class="stage-tab" aria-pressed="false" data-view="kehitys">Progress</button>
           <button type="button" class="stage-tab" aria-pressed="false" data-view="viikko">Week</button>
           <button type="button" class="stage-tab" aria-pressed="false" data-view="ohje">Exercise guide</button>
         </div>
@@ -119,19 +119,34 @@
     </div>
     <div class="journey">
       <article>
-        <a href="kuvat/viikko-vaalea.webp" aria-label="Enlarge the weekly plan"><img src="kuvat/pienet/viikko-vaalea.webp" loading="lazy" alt="Weekly plan and option to start a make-up workout"></a>
-        <h3>Program and weekly plan</h3>
-        <p>Build a program and assign exercises to training days. The weekly view shows completed and remaining work.</p>
+        <a href="kuvat/reeni-dark-sarjakirjaus.webp" aria-label="Enlarge active workout set logging"><img src="kuvat/pienet/reeni-dark-sarjakirjaus.webp" width="540" height="1200" loading="lazy" alt="Active workout, set logging and rest timer in Reeni Dark theme"></a>
+        <h3>Workout and set logging</h3>
+        <p>Log weights, reps and optional reps in reserve (RIR). Marking a set complete starts the rest timer, and the exercise history button shows the five most recent sessions.</p>
       </article>
       <article>
-        <a href="kuvat/historia-tumma.webp" aria-label="Enlarge quick history"><img src="kuvat/pienet/historia-tumma.webp" loading="lazy" alt="Previous bench press sets and notes"></a>
-        <h3>Logging sets</h3>
-        <p>Log weight and reps, with optional reps in reserve (RIR). The exercise history button shows the five most recent sessions. Marking a set complete starts the rest timer.</p>
+        <a href="kuvat/reeni-dark-kalenteri.webp" aria-label="Enlarge workout calendar"><img src="kuvat/pienet/reeni-dark-kalenteri.webp" width="540" height="1200" loading="lazy" alt="Workout calendar and planned workouts in Reeni Dark theme"></a>
+        <h3>Workout calendar and programs</h3>
+        <p>Build your program and place training days on the workout calendar. View planned sessions in the monthly view and start or move a workout straight from the calendar.</p>
       </article>
       <article>
-        <a href="kuvat/kehitys.webp" aria-label="Enlarge the progress chart"><img src="kuvat/pienet/kehitys.webp" loading="lazy" alt="Weekly total lifting volume"></a>
-        <h3>History and progress charts</h3>
-        <p>Browse workouts in a list or monthly calendar. Track total lifting volume, the heaviest set for an exercise and its estimated one-rep max.</p>
+        <a href="kuvat/reeni-dark-viikkoyhteenveto.webp" aria-label="Enlarge workout history weekly summary"><img src="kuvat/pienet/reeni-dark-viikkoyhteenveto.webp" width="540" height="1200" loading="lazy" alt="Workout history and weekly summary in Reeni Dark theme"></a>
+        <h3>Workout history and weekly summary</h3>
+        <p>Browse completed workouts by week or in a monthly calendar. The weekly summary totals sessions, duration, working sets, volume and the change from the previous week.</p>
+      </article>
+      <article>
+        <a href="kuvat/reeni-dark-harjoitusvolyymi.webp" aria-label="Enlarge training volume progress chart"><img src="kuvat/pienet/reeni-dark-harjoitusvolyymi.webp" width="540" height="1200" loading="lazy" alt="Weekly training volume chart in Reeni Dark theme"></a>
+        <h3>Progress tracking</h3>
+        <p>Track weekly training volume alongside each exercise’s heaviest set and estimated one-rep max across selectable periods.</p>
+      </article>
+      <article>
+        <a href="kuvat/reeni-dark-liikeohje.webp" aria-label="Enlarge illustrated back squat guide"><img src="kuvat/pienet/reeni-dark-liikeohje.webp" width="540" height="1200" loading="lazy" alt="Illustrated back squat exercise guide in Reeni Dark theme"></a>
+        <h3 id="liikekirjasto">Exercise library and guides</h3>
+        <p>The library includes 165 standard exercises and supports custom entries. Reeni’s own illustrations show the start and end positions for 24 exercises.</p>
+      </article>
+      <article>
+        <a href="kuvat/reeni-dark-painonkehitys.webp" aria-label="Enlarge weight progress chart"><img src="kuvat/pienet/reeni-dark-painonkehitys.webp" width="540" height="1200" loading="lazy" alt="Body weight tracking and trend chart in Reeni Dark theme"></a>
+        <h3>Body weight tracking</h3>
+        <p>Log your body weight and follow trends on a clear chart across selectable periods. You can also hide the Weight section in Settings.</p>
       </article>
     </div>
   </section>
@@ -140,20 +155,16 @@
     <h2 id="extras-title">Other features</h2>
     <dl>
       <div>
-        <dt id="liikekirjasto"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Exercise library</dt>
-        <dd>The library comes with 165 exercises and supports custom entries. Reeni’s own illustrations show the start and end positions for 24 exercises. <a href="kuvat/ohje-vaalea.webp">View the back squat guide</a>.</dd>
-      </div>
-      <div>
         <dt><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m2 18 7-7 4 4 9-10m-7 0h7v7"/></svg>Set-by-set progression</dt>
         <dd>Reeni compares sets with previous performances and suggests the next weight or rep count for an exercise in your program. You can apply the suggestion during the workout.</dd>
       </div>
       <div>
-        <dt><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M7 9q5-4 10 0m-5 3 2-4"/></svg>Body weight tracking</dt>
-        <dd>Log your weight and track changes over time. You can hide this section in the app.</dd>
+        <dt><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h4c4 0 6 12 10 12h4m-3-3 3 3-3 3M3 18h4l2-2m6-8 2-2h4m-3-3 3 3-3 3"/></svg>Alternative exercises and make-up workouts</dt>
+        <dd>Assign up to two alternatives to a main exercise. Combine exercises or sets missed during the week into a make-up workout. <a href="kuvat/viikko-tumma.webp">View the weekly plan screen</a>.</dd>
       </div>
       <div>
-        <dt><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h4c4 0 6 12 10 12h4m-3-3 3 3-3 3M3 18h4l2-2m6-8 2-2h4m-3-3 3 3-3 3"/></svg>Alternative exercises and make-up workouts</dt>
-        <dd>Assign up to two alternatives to a main exercise. Combine exercises or sets missed during the week into a make-up workout.</dd>
+        <dt><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Quick exercise history</dt>
+        <dd>Check the five most recent sessions for an exercise during a workout, including notes and effort ratings. <a href="kuvat/historia-tumma.webp">View quick exercise history</a>.</dd>
       </div>
       <div>
         <dt><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Bring your workout history</dt>
@@ -162,31 +173,31 @@
     </dl>
   </section>
 
-  <!-- AI COACHING — BLUE-SILVER AURORA SECTION -->
+  <!-- AI COACHING — EMERALD-TURQUOISE AURORA SECTION -->
   <section id="tekoaly" class="section wrap">
     <div class="ai-showcase">
       <svg class="ai-waves" viewBox="0 0 1200 720" preserveAspectRatio="none" aria-hidden="true">
         <defs>
-          <linearGradient id="auroraBlue" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0"/>
-            <stop offset="38%" stop-color="#3b82f6" stop-opacity="0.72"/>
-            <stop offset="70%" stop-color="#7dd3fc" stop-opacity="0.85"/>
-            <stop offset="100%" stop-color="#e2ecff" stop-opacity="0.35"/>
+          <linearGradient id="auroraEmerald" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#008f62" stop-opacity="0"/>
+            <stop offset="38%" stop-color="#008f62" stop-opacity="0.68"/>
+            <stop offset="70%" stop-color="#20c9ae" stop-opacity="0.72"/>
+            <stop offset="100%" stop-color="#65e5ac" stop-opacity="0.28"/>
           </linearGradient>
-          <linearGradient id="auroraSilver" x1="0%" y1="100%" x2="100%" y2="0%">
-            <stop offset="0%" stop-color="#60a5fa" stop-opacity="0"/>
-            <stop offset="50%" stop-color="#e2e8f0" stop-opacity="0.75"/>
-            <stop offset="100%" stop-color="#93c5fd" stop-opacity="0"/>
+          <linearGradient id="auroraLime" x1="0%" y1="100%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#20c9ae" stop-opacity="0"/>
+            <stop offset="50%" stop-color="#65e5ac" stop-opacity="0.65"/>
+            <stop offset="100%" stop-color="#c2f477" stop-opacity="0"/>
           </linearGradient>
           <filter id="aiBlur" x="-30%" y="-30%" width="160%" height="160%">
             <feGaussianBlur stdDeviation="28"/>
           </filter>
         </defs>
-        <path d="M-80 620 C 260 540, 480 280, 1280 80" fill="none" stroke="url(#auroraBlue)" stroke-width="92" filter="url(#aiBlur)" opacity="0.65"/>
-        <path d="M-40 660 C 340 590, 620 340, 1260 150" fill="none" stroke="url(#auroraSilver)" stroke-width="46" filter="url(#aiBlur)" opacity="0.5"/>
-        <path class="wave-ribbon" d="M-40 600 C 310 520, 560 280, 1260 95" fill="none" stroke="url(#auroraSilver)" stroke-width="2" opacity="0.75"/>
-        <path class="wave-ribbon" d="M-20 632 C 350 560, 630 330, 1270 155" fill="none" stroke="url(#auroraBlue)" stroke-width="1.6" opacity="0.6"/>
-        <path class="wave-ribbon" d="M20 670 C 420 600, 710 390, 1290 230" fill="none" stroke="url(#auroraSilver)" stroke-width="1.2" opacity="0.45"/>
+        <path d="M-80 620 C 260 540, 480 280, 1280 80" fill="none" stroke="url(#auroraEmerald)" stroke-width="92" filter="url(#aiBlur)" opacity="0.62"/>
+        <path d="M-40 660 C 340 590, 620 340, 1260 150" fill="none" stroke="url(#auroraLime)" stroke-width="46" filter="url(#aiBlur)" opacity="0.45"/>
+        <path class="wave-ribbon" d="M-40 600 C 310 520, 560 280, 1260 95" fill="none" stroke="url(#auroraLime)" stroke-width="2" opacity="0.65"/>
+        <path class="wave-ribbon" d="M-20 632 C 350 560, 630 330, 1270 155" fill="none" stroke="url(#auroraEmerald)" stroke-width="1.6" opacity="0.55"/>
+        <path class="wave-ribbon" d="M20 670 C 420 600, 710 390, 1290 230" fill="none" stroke="url(#auroraLime)" stroke-width="1.2" opacity="0.4"/>
       </svg>
 
       <div class="ai-grid">
@@ -196,10 +207,10 @@
           <p class="ai-lead">The program request includes research-informed principles, such as progressing gradually and adjusting set volume to recovery. The aim is to help the AI interpret progress and propose a usable program by giving it more context than a workout log alone.</p>
           <p class="ai-lead">Reeni prepares the data on your phone. You share it with an AI service of your choice, which produces the analysis or program. Reeni checks the imported program’s structure and exercise references. You decide whether the program suits you and confirm before saving.</p>
           <div class="ai-mode-switch" role="group" aria-label="AI coaching tab">
-            <button type="button" class="ai-pill" data-ai-view="tekoaly" aria-controls="analysisSteps aiPhoneImg">Analyze</button>
-            <button type="button" class="ai-pill is-active" data-ai-view="tekoaly-ohjelma" aria-controls="programSteps aiPhoneImg">New program</button>
+            <button type="button" class="ai-pill is-active" aria-pressed="true" data-ai-view="tekoaly" aria-controls="analysisSteps aiPhoneImg">Analyze</button>
+            <button type="button" class="ai-pill" aria-pressed="false" data-ai-view="tekoaly-ohjelma" aria-controls="programSteps aiPhoneImg">New program</button>
           </div>
-          <div id="analysisSteps" hidden>
+          <div id="analysisSteps">
             <ol class="ai-steps">
               <li><span class="step-num">1</span>
                 <div><strong>Select a period</strong><p>Open Training → AI coaching → Analyze (Treeni → Tekoälyvalmennus → Analysoi). Select a period, such as 30 days, and review the data in Advanced settings (Lisäasetukset).</p></div>
@@ -212,7 +223,7 @@
               </li>
             </ol>
           </div>
-          <div id="programSteps">
+          <div id="programSteps" hidden>
             <ol class="ai-steps">
               <li><span class="step-num">1</span>
                 <div><strong>Describe your starting point</strong><p>In New program (Uusi ohjelma), enter your goals, time, equipment and any constraints. The default period is 60 days. Choose <strong>No history</strong> (Ilman historiaa) to prepare a request with your preferences and active exercise library, including your own exercises.</p></div>
@@ -232,13 +243,14 @@
           <button type="button" class="ai-phone-wrap" aria-haspopup="dialog">
             <svg class="zoom" aria-hidden="true"><use href="#ic-zoom"/></svg>
             <img id="aiPhoneImg"
-                 src="kuvat/pienet/tekoaly-ohjelma-tumma.webp"
-                 alt="New program, dark theme"
+                 src="kuvat/pienet/reeni-dark-tekoalyvalmennus.webp"
+                 alt="AI coaching (Analyze), Reeni Dark theme"
                  width="1080" height="2400" loading="lazy">
           </button>
           <div class="ai-mode-switch" role="group" aria-label="AI coaching preview theme">
-            <button type="button" class="ai-pill is-active" data-ai-theme="dark">Dark</button>
-            <button type="button" class="ai-pill" data-ai-theme="light">Light</button>
+            <button type="button" class="ai-pill is-active" aria-pressed="true" data-ai-theme="reeni-dark">Reeni Dark</button>
+            <button type="button" class="ai-pill" aria-pressed="false" data-ai-theme="dark">Dark</button>
+            <button type="button" class="ai-pill" aria-pressed="false" data-ai-theme="light">Light</button>
           </div>
         </div>
       </div>
@@ -255,6 +267,7 @@
       </div>
       <div class="filter-bar" role="group" aria-label="Filter screenshots">
         <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="reeni-dark">Reeni Dark</button>
         <button type="button" class="filter-btn" data-filter="dark">Dark</button>
         <button type="button" class="filter-btn" data-filter="light">Light</button>
         <button type="button" class="filter-btn" data-filter="ai">AI</button>

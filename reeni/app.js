@@ -15,30 +15,51 @@
   window.addEventListener("hashchange", openLinkedAnswer);
   openLinkedAnswer();
 
-  const shots = [
-    ["historia-tumma", "Liikkeen pikahistoria", "Quick exercise history", "dark"],
-    ["kehitys", "Kehityskäyrä", "Progress chart", "light"],
-    ["viikko-tumma", "Viikon ohjelma", "Weekly plan", "dark"],
-    ["ohje-vaalea", "Takakyykky", "Back squat", "light"],
-    ["yleisnakyma", "Treenin yleisnäkymä", "Workout overview", "light"],
-    ["historia-vaalea", "Liikkeen pikahistoria", "Quick exercise history", "light"],
-    ["ohje-tumma", "Takakyykky", "Back squat", "dark"],
-    ["viikko-vaalea", "Viikon ohjelma", "Weekly plan", "light"],
-    ["etusivu-tumma", "Etusivu mieshahmolla", "Home with male character", "dark"],
-    ["etusivu-nainen-tumma", "Etusivu naishahmolla", "Home with female character", "dark"],
-    ["etusivu-vaalea", "Etusivu mieshahmolla", "Home with male character", "light"],
-    ["etusivu-nainen-vaalea", "Etusivu naishahmolla", "Home with female character", "light"],
-    ["tekoaly-ohjelma-tumma", "Uusi ohjelma", "New program", "dark"],
-    ["tekoaly-tumma", "Analysoi", "Analyze", "dark"],
-    ["tekoaly-ohjelma-vaalea", "Uusi ohjelma", "New program", "light"],
-    ["tekoaly-vaalea", "Analysoi", "Analyze", "light"]
-  ].map(([name, fi, en, theme]) => ({
-    src: "kuvat/" + name + ".webp", preview: "kuvat/pienet/" + name + ".webp",
-    title: label(fi, en), theme, ai: name.startsWith("tekoaly"),
-    tag: theme === "light" ? label("Vaalea", "Light") : label("Tumma", "Dark")
-  }));
+  const themeTag = theme => {
+    if (theme === "reeni-dark") return "Reeni Dark";
+    return theme === "light" ? label("Vaalea", "Light") : label("Tumma", "Dark");
+  };
+  const themeDescription = theme => {
+    if (theme === "reeni-dark") return label("Reeni Dark -teema", "Reeni Dark theme");
+    return theme === "light" ? label("vaalea teema", "light theme") : label("tumma teema", "dark theme");
+  };
 
-  const themeName = tag => tag.toLowerCase() + label(" teema", " theme");
+  const shots = [
+    ["reeni-dark-sarjakirjaus", "Sarjakirjaus", "Set logging", "reeni-dark", false],
+    ["reeni-dark-liikeohje", "Liikeohje", "Exercise guide", "reeni-dark", false],
+    ["reeni-dark-harjoitusvolyymi", "Harjoitusvolyymi", "Training volume", "reeni-dark", false],
+    ["reeni-dark-viikkoyhteenveto", "Viikkoyhteenveto", "Weekly summary", "reeni-dark", false],
+    ["reeni-dark-kalenteri", "Harjoituskalenteri", "Workout calendar", "reeni-dark", false],
+    ["reeni-dark-tekoalyvalmennus", "Tekoälyvalmennus", "AI coaching", "reeni-dark", true],
+    ["reeni-dark-painonkehitys", "Painonkehitys", "Weight progress", "reeni-dark", false],
+    ["reeni-dark-etusivu", "Etusivu", "Home screen", "reeni-dark", false],
+    ["historia-tumma", "Liikkeen pikahistoria", "Quick exercise history", "dark", false],
+    ["kehitys", "Kehityskäyrä", "Progress chart", "light", false],
+    ["viikko-tumma", "Viikon ohjelma", "Weekly plan", "dark", false],
+    ["ohje-vaalea", "Takakyykky", "Back squat", "light", false],
+    ["yleisnakyma", "Treenin yleisnäkymä", "Workout overview", "light", false],
+    ["historia-vaalea", "Liikkeen pikahistoria", "Quick exercise history", "light", false],
+    ["ohje-tumma", "Takakyykky", "Back squat", "dark", false],
+    ["viikko-vaalea", "Viikon ohjelma", "Weekly plan", "light", false],
+    ["etusivu-tumma", "Etusivu mieshahmolla", "Home with male character", "dark", false],
+    ["etusivu-nainen-tumma", "Etusivu naishahmolla", "Home with female character", "dark", false],
+    ["etusivu-vaalea", "Etusivu mieshahmolla", "Home with male character", "light", false],
+    ["etusivu-nainen-vaalea", "Etusivu naishahmolla", "Home with female character", "light", false],
+    ["tekoaly-ohjelma-tumma", "Uusi ohjelma", "New program", "dark", true],
+    ["tekoaly-tumma", "Analysoi", "Analyze", "dark", true],
+    ["tekoaly-ohjelma-vaalea", "Uusi ohjelma", "New program", "light", true],
+    ["tekoaly-vaalea", "Analysoi", "Analyze", "light", true]
+  ].map(([name, fi, en, theme, ai]) => ({
+    name,
+    src: "kuvat/" + name + ".webp",
+    preview: "kuvat/pienet/" + name + ".webp",
+    title: label(fi, en),
+    theme,
+    ai,
+    narrow: name.startsWith("historia-"),
+    tag: themeTag(theme)
+  }));
+  const shotByName = new Map(shots.map(shot => [shot.name, shot]));
 
   const menu = one(".menu-button");
   const links = one("#navLinks");
@@ -71,48 +92,90 @@
   }
 
   const themeToggle = one("#themeToggle");
-  function preview(img, view, theme) {
-    const suffix = theme === "light" ? "vaalea" : "tumma";
-    const shot = shots.find(item => item.src === "kuvat/" + view + "-" + suffix + ".webp");
+  function applyShot(img, shot) {
     img.src = shot.preview;
-    img.alt = shot.title + ", " + themeName(shot.tag);
-    img.width = view === "historia" ? 840 : 1080;
+    img.alt = shot.title + ", " + themeDescription(shot.theme);
+    img.width = shot.narrow ? 840 : 1080;
+    img.height = 2400;
     img.parentElement.setAttribute("aria-label", label("Suurenna kuva – ", "Enlarge image – ") + img.alt);
   }
+  const stageViews = {
+    etusivu: {
+      dark: ["reeni-dark-etusivu", "reeni-dark-sarjakirjaus"],
+      light: ["etusivu-vaalea", "etusivu-nainen-vaalea"]
+    },
+    kehitys: {
+      dark: ["reeni-dark-harjoitusvolyymi"],
+      light: ["kehitys"]
+    },
+    viikko: {
+      dark: ["reeni-dark-viikkoyhteenveto"],
+      light: ["viikko-vaalea"]
+    },
+    ohje: {
+      dark: ["reeni-dark-liikeohje"],
+      light: ["ohje-vaalea"]
+    }
+  };
   const tabs = all(".stage-tab");
   function showView(tab) {
     select(tabs, tab);
     const theme = document.documentElement.dataset.theme;
+    const names = stageViews[tab.dataset.view][theme === "light" ? "light" : "dark"];
     const second = one("#secondPhoneImg");
-    second.parentElement.hidden = tab.dataset.view !== "etusivu";
-    preview(one("#heroPhoneImg"), tab.dataset.view, theme);
-    if (!second.parentElement.hidden) preview(second, "etusivu-nainen", theme);
+    applyShot(one("#heroPhoneImg"), shotByName.get(names[0]));
+    second.parentElement.hidden = names.length < 2;
+    if (names.length >= 2) applyShot(second, shotByName.get(names[1]));
   }
   tabs.forEach(tab => tab.addEventListener("click", () => showView(tab)));
   showView(one(".stage-tab.is-active"));
 
   const aiViews = all("[data-ai-view]");
   const aiThemes = all("[data-ai-theme]");
+  const aiMap = {
+    tekoaly: {
+      "reeni-dark": "reeni-dark-tekoalyvalmennus",
+      dark: "tekoaly-tumma",
+      light: "tekoaly-vaalea"
+    },
+    "tekoaly-ohjelma": {
+      dark: "tekoaly-ohjelma-tumma",
+      light: "tekoaly-ohjelma-vaalea"
+    }
+  };
   function showAI(theme, view = one("[data-ai-view].is-active").dataset.aiView) {
-    one("#analysisSteps").hidden = view !== "tekoaly";
-    one("#programSteps").hidden = view !== "tekoaly-ohjelma";
-    select(aiViews, aiViews.find(btn => btn.dataset.aiView === view));
-    select(aiThemes, aiThemes.find(btn => btn.dataset.aiTheme === theme));
-    preview(one("#aiPhoneImg"), view, theme);
+    let resolvedView = view;
+    let resolvedTheme = theme;
+    if (!aiMap[resolvedView][resolvedTheme]) {
+      resolvedTheme = "dark";
+    }
+    one("#analysisSteps").hidden = resolvedView !== "tekoaly";
+    one("#programSteps").hidden = resolvedView !== "tekoaly-ohjelma";
+    select(aiViews, aiViews.find(btn => btn.dataset.aiView === resolvedView));
+    select(aiThemes, aiThemes.find(btn => btn.dataset.aiTheme === resolvedTheme));
+    applyShot(one("#aiPhoneImg"), shotByName.get(aiMap[resolvedView][resolvedTheme]));
   }
   aiViews.forEach(btn => btn.addEventListener("click", () =>
     showAI(one("[data-ai-theme].is-active").dataset.aiTheme, btn.dataset.aiView)));
-  aiThemes.forEach(btn => btn.addEventListener("click", () => showAI(btn.dataset.aiTheme)));
-  showAI("dark");
+  aiThemes.forEach(btn => btn.addEventListener("click", () => {
+    const requestedTheme = btn.dataset.aiTheme;
+    const currentView = one("[data-ai-view].is-active").dataset.aiView;
+    const targetView = requestedTheme === "reeni-dark" ? "tekoaly" : currentView;
+    showAI(requestedTheme, targetView);
+  }));
+  showAI("reeni-dark", "tekoaly");
   themeToggle.addEventListener("click", () => {
     const light = document.documentElement.dataset.theme === "dark";
     const theme = light ? "light" : "dark";
     document.documentElement.dataset.theme = theme;
     themeToggle.setAttribute("aria-pressed", String(light));
-    one(".theme-label").textContent = light ? label("Tumma", "Dark") : label("Vaalea", "Light");
-    one('meta[name="theme-color"]').content = light ? "#e4ece1" : "#051d15";
+    const nextLabel = light ? label("Tumma", "Dark") : label("Vaalea", "Light");
+    one(".theme-label").textContent = nextLabel;
+    themeToggle.setAttribute("aria-label", nextLabel + label(" teema", " theme"));
+    one('meta[name="theme-color"]').content = light ? "#e4ece1" : "#0b1210";
     showView(one(".stage-tab.is-active"));
-    showAI(theme);
+    const activeAiView = one("[data-ai-view].is-active").dataset.aiView;
+    showAI(light ? "light" : (activeAiView === "tekoaly" ? "reeni-dark" : "dark"), activeAiView);
   });
 
   const dialog = one("#lightbox");
@@ -123,7 +186,7 @@
     index = (i + slides.length) % slides.length;
     const shot = slides[index];
     one("#lightboxImg").src = shot.src;
-    one("#lightboxImg").alt = shot.title;
+    one("#lightboxImg").alt = shot.title + ", " + themeDescription(shot.theme);
     one("#lightboxCaption").textContent = shot.title + " · " + shot.tag + " · " + (index + 1) + "/" + slides.length;
     if (!dialog.open) dialog.showModal();
   }
@@ -134,8 +197,19 @@
     if (e.target === dialog) dialog.close();
   });
   dialog.addEventListener("keydown", e => {
-    if (e.key === "ArrowRight") showSlide(index + 1);
-    if (e.key === "ArrowLeft") showSlide(index - 1);
+    if (e.key === "ArrowRight") {
+      e.preventDefault();
+      showSlide(index + 1);
+    } else if (e.key === "ArrowLeft") {
+      e.preventDefault();
+      showSlide(index - 1);
+    } else if (e.key === "Home") {
+      e.preventDefault();
+      showSlide(0);
+    } else if (e.key === "End") {
+      e.preventDefault();
+      showSlide(slides.length - 1);
+    }
   });
   // Keep vertical scrolling and pinch zoom native. Ignore multi-touch and short drags.
   const stage = one(".lightbox-stage");
@@ -164,9 +238,9 @@
       showSlide(group.findIndex(shot => shot.preview === src), group);
     });
   });
-  const steps = all(".journey a");
-  const examples = steps.map(link => shots.find(shot => shot.src === link.getAttribute("href")));
-  steps.forEach((link, i) => link.addEventListener("click", event => {
+  const featureLinks = all('.journey a, .extras a[href^="kuvat/"]');
+  const examples = featureLinks.map(link => shots.find(shot => shot.src === link.getAttribute("href")));
+  featureLinks.forEach((link, i) => link.addEventListener("click", event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey) return;
     event.preventDefault();
     showSlide(i, examples);
@@ -185,15 +259,21 @@
       const card = document.createElement("button");
       card.type = "button";
       card.className = "shot-card";
-      card.setAttribute("aria-label", label("Suurenna ", "Enlarge ") + shot.title + ", " + themeName(shot.tag));
+      card.setAttribute("aria-label", label("Suurenna ", "Enlarge ") + shot.title + ", " + themeDescription(shot.theme));
       const img = document.createElement("img");
       img.alt = "";
       img.loading = "lazy";
+      img.decoding = "async";
+      img.width = 540;
+      img.height = shot.narrow ? 1543 : 1200;
       img.src = shot.preview;
       const title = document.createElement("span");
       title.className = "shot-title";
       title.textContent = shot.title;
-      card.append(img, title);
+      const meta = document.createElement("span");
+      meta.className = "shot-meta";
+      meta.textContent = shot.tag;
+      card.append(img, title, meta);
       card.onclick = () => showSlide(i, items);
       gallery.append(card);
     });
